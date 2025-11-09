@@ -1,0 +1,19 @@
+{
+    "version": 2,
+    "name": "frontend",
+    "builds": [
+        {
+            "src": "frontend/index.html",
+            "use": "@vercel/static-build",
+            "config": {
+                "distDir": "dist"
+            }
+        }
+    ],
+    "routes": [
+        {
+            "src": "/(.*)",
+            "dest": "/"
+        }
+    ]
+}
